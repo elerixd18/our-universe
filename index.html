@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#03020a">
+
+    <title>Our Universe ✦</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+
+    <div class="background">
+
+        <div class="nebula nebula-one"></div>
+        <div class="nebula nebula-two"></div>
+        <div class="nebula nebula-three"></div>
+
+        <div class="stars"></div>
+
+        <canvas id="spaceCanvas"></canvas>
+
+        <div class="vignette"></div>
+
+    </div>
+
+
+    <!-- SHOOTING STAR -->
+
+    <div class="shooting-star"></div>
+
+
+    <!-- INTRO -->
+
+    <main class="intro" id="intro">
+
+        <div class="intro-content" id="introContent">
+
+            <div class="intro-symbol">✦</div>
+
+            <span class="eyebrow">A LITTLE UNIVERSE</span>
+
+            <h1>Para vos<span> .</span></h1>
+
+            <p>
+                Hay cosas que merecen su propio universo.
+            </p>
+
+            <button class="primary-button" id="enterButton">
+                <span>Descubrir</span>
+                <span class="button-arrow">↗</span>
+            </button>
+
+            <div class="intro-footer">
+                AN EXPERIENCE MADE WITH LOVE
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- WELCOME -->
+
+    <section class="welcome screen" id="welcome">
+
+        <div class="welcome-content">
+
+            <span class="eyebrow">WELCOME TO YOUR UNIVERSE</span>
+
+            <h2>
+                Bienvenida, mi amor.<span> .</span>
+            </h2>
+
+            <p>
+                Un pequeño universo creado especialmente para tip.
+                Cada estrella tiene una historia.
+                Cada rincón guarda algo especial.
+            </p>
+
+            <button class="primary-button" id="exploreButton">
+                Entrar al universo
+                <span class="button-arrow">→</span>
+            </button>
+
+        </div>
+
+        <div class="welcome-orb">✦</div>
+
+    </section>
+
+
+    <!-- MAIN UNIVERSE -->
+
+    <main class="universe screen" id="universe">
+
+        <!-- HEADER -->
+
+        <header class="universe-header">
+
+            <div class="brand">
+                <span>✦</span>
+                OUR UNIVERSE
+            </div>
+
+            <div class="header-status">
+                <span class="status-dot"></span>
+                A PRIVATE LITTLE WORLD
+            </div>
+
+        </header>
+
+
+        <!-- TITLE -->
+
+        <div class="universe-title">
+
+            <span class="eyebrow">SOMEWHERE IN THE INFINITE</span>
+
+            <h2>Nuestro universo<span> .</span></h2>
+
+            <p>Un lugar donde cada detalle tiene un significado.</p>
+
+        </div>
+
+
+        <!-- SOLAR SYSTEM -->
+
+        <div class="solar-container">
+
+            <div class="orbit orbit-one">
+                <div class="orbit-planet planet-one">🌎</div>
+            </div>
+
+            <div class="orbit orbit-two">
+                <div class="orbit-planet planet-two">🪐</div>
+            </div>
+
+            <div class="orbit orbit-three">
+                <div class="orbit-planet planet-three">🔵</div>
+            </div>
+
+            <div class="orbit orbit-four">
+                <div class="orbit-planet planet-four">🟣</div>
+            </div>
+
+            <div class="sun">
+                <div class="sun-core">☀</div>
+            </div>
+
+        </div>
+
+
+        <!-- MAIN PLANET -->
+
+        <div class="main-planet" id="mainPlanet">
+
+            <div class="planet-glow"></div>
+
+            <div class="planet-surface">
+                🌍
+            </div>
+
+            <div class="planet-ring"></div>
+
+        </div>
+
+
+        <!-- MOON -->
+
+        <div class="moon-container" id="moon">
+
+            <div class="moon-icon">🌙</div>
+
+            <span class="moon-label">LUNAR ARCHIVE</span>
+
+        </div>
+
+        <div class="moon-message" id="moonMessage"></div>
+
+
+        <!-- BLACK HOLE -->
+
+        <div class="black-hole" id="blackHole">
+
+            <div class="black-hole-ring"></div>
+            <div class="black-hole-core"></div>
+
+        </div>
+
+        <div class="black-hole-label">
+            UNKNOWN REGION
+        </div>
+
+
+        <!-- INTERACTIVE STARS -->
+
+        <div class="memory-star star-a"
+             data-title="El comienzo"
+             data-message="Donde todo empezó. Un pequeño instante que merece permanecer en el tiempo. 💗">
+            ✦
+        </div>
+
+        <div class="memory-star star-b"
+             data-title="Sonrisas"
+             data-message="Gracias por cada sonrisa, cada momento y cada pequeño detalle. ✨">
+            ✦
+        </div>
+
+        <div class="memory-star star-c"
+             data-title="Recuerdos"
+             data-message="Hay momentos que pasan, pero nunca dejan de ser especiales. 🌙">
+            ✦
+        </div>
+
+        <div class="memory-star star-d"
+             data-title="Algo especial"
+             data-message="Incluso en un universo infinito, hay cosas que consiguen destacar. Como vos. 💌">
+            ✦
+        </div>
+
+
+        <!-- FUTURE ARCHIVE -->
+
+        <button class="future-card interactive-card" id="futureCard">
+
+            <span class="card-icon">⌛</span>
+
+            <span class="card-label">TEMPORAL ARCHIVE</span>
+
+            <strong>Registro del futuro</strong>
+
+            <span class="card-description">
+                Un mensaje esperando ser descubierto.
+            </span>
+
+            <span class="card-arrow">↗</span>
+
+        </button>
+
+
+        <!-- SECRET LETTER -->
+
+        <button class="letter-trigger" id="openLetter">
+            <span>✉</span>
+            Una carta para ti 💖.
+        </button>
+
+
+        <!-- FOOTER -->
+
+        <footer class="universe-footer">
+
+            <span>EST. IN A LITTLE UNIVERSE</span>
+
+            <span>∞</span>
+
+            <span>MADE WITH LOVE</span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- MODAL -->
+
+    <div class="modal-overlay" id="modalOverlay">
+
+        <div class="modal" id="modal">
+
+            <button class="modal-close" id="closeModal">×</button>
+
+            <div class="modal-decoration">✦</div>
+
+            <span class="eyebrow" id="modalEyebrow">
+                MEMORY FOUND
+            </span>
+
+            <h3 id="modalTitle">Recuerdo</h3>
+
+            <p id="modalMessage"></p>
+
+            <div class="modal-footer">
+                A LITTLE PIECE OF THIS UNIVERSE
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SECRET LETTER MODAL -->
+
+    <div class="modal-overlay" id="letterOverlay">
+
+        <div class="modal letter-modal">
+
+            <button class="modal-close" id="closeLetter">×</button>
+
+            <div class="modal-decoration">♡</div>
+
+            <span class="eyebrow">PERSONAL MESSAGE</span>
+
+            <h3>Para vos.</h3>
+
+            <p id="letterText"></p>
+
+            <div class="letter-signature">
+                Con amor, siempre. 💗
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FUTURE MODAL -->
+
+    <div class="modal-overlay" id="futureOverlay">
+
+        <div class="modal">
+
+            <button class="modal-close" id="closeFuture">×</button>
+
+            <div class="modal-decoration">⌛</div>
+
+            <span class="eyebrow">TEMPORAL ARCHIVE</span>
+
+            <h3>Registro encontrado.</h3>
+
+            <p id="futureMessage"></p>
+
+            <div class="modal-footer">
+                ARCHIVE STATUS: UNLOCKED
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- BLACK HOLE EVENT -->
+
+    <div class="black-hole-event" id="blackHoleEvent">
+
+        <div class="event-content">
+
+            <span class="eyebrow">UNKNOWN DIMENSION</span>
+
+            <div class="event-symbol">◉</div>
+
+            <h2>Más allá del universo.</h2>
+
+            <p>
+                Incluso en los lugares más desconocidos,
+                siempre puede existir algo especial.
+            </p>
+
+            <button class="primary-button" id="returnUniverse">
+                Volver al universo
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
